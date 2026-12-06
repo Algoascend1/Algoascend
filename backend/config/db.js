@@ -14,9 +14,10 @@ async function connectDB() {
     console.log('MongoDB connected');
   } catch (err) {
     mongoStatus.isConnected = false;
-    console.error('MongoDB connection failed');
+    console.error('MongoDB connection failed:', err.message);
   }
 }
 
 module.exports = { connectDB, mongoStatus };
+
 
