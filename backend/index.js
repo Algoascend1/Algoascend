@@ -30,6 +30,7 @@ const allowedOrigins = [
 
   "https://algofinalweb.vercel.app",
   "https://algofinalweb-rho.vercel.app",
+  "https://algoascend-frontend.vercel.app",
 
   "https://algoascend.in",
   "https://www.algoascend.in",
@@ -105,3 +106,5 @@ app.listen(PORT, () => {
 });
 
 module.exports = app;
+
+
