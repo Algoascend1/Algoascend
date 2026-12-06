@@ -25,14 +25,14 @@ const Sidebar: React.FC = () => {
 
   const [user, setUser] = useState<User | null>(null);
 
-  // ✅ Fetch user
+  // âœ… Fetch user
   useEffect(() => {
     const fetchUser = async () => {
       try {
         const token = localStorage.getItem("token");
         if (!token) return;
 
-        const res = await axios.get("https://algofinalweb-backend-rohit.onrender.com/api/auth/me", {
+        const res = await axios.get("https://algoascend-backend.vercel.app/api/auth/me", {
           headers: {
             Authorization: `Bearer ${token}`,
           },
@@ -47,7 +47,7 @@ const Sidebar: React.FC = () => {
     fetchUser();
   }, []);
 
-  // ✅ Sidebar items with routes
+  // âœ… Sidebar items with routes
   const navItems = [
     { label: "Dashboard", icon: LayoutDashboard, path: "/lms" },
     { label: "Courses", icon: BookOpen, path: "/courses" },
@@ -59,7 +59,7 @@ const Sidebar: React.FC = () => {
     { label: "Placement", icon: Briefcase, path: "/lms/placement", highlight: true },
   ];
 
-  // ✅ Profile click
+  // âœ… Profile click
   const handleProfileClick = () => {
     const token = localStorage.getItem("token");
 

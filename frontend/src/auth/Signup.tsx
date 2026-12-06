@@ -80,7 +80,7 @@ export default function Signup() {
       setLoading(true);
 
       const response = await axios.post(
-        'https://algofinalweb-backend-rohit.onrender.com/api/auth/signup',
+        'https://algoascend-backend.vercel.app/api/auth/signup',
         {
           name: formData.fullName,
           email: formData.email,
@@ -133,7 +133,7 @@ export default function Signup() {
           <h1 className="text-5xl font-bold text-white leading-tight">
             Start your journey
             <br />
-            <span className="text-blue-500">— AlgoAscend</span>
+            <span className="text-blue-500">â€” AlgoAscend</span>
           </h1>
 
           <img

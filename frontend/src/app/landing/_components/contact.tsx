@@ -22,7 +22,7 @@ import {
 } from "lucide-react";
 
 const courses = [
-  "Programming with Python – Beginner to Advanced",
+  "Programming with Python â€“ Beginner to Advanced",
   "Data Structures & Algorithms Mastery",
   "System Design Fundamentals",
   "Git, Linux & Developer Tools Bootcamp",
@@ -43,7 +43,7 @@ const courses = [
 export default function Contact() {
 const API_URL =
   import.meta.env.VITE_API_URL ||
-  "https://algofinalweb-backend-rohit.onrender.com";
+  "https://algoascend-backend.vercel.app";
 
   const [formData, setFormData] = useState({
     firstName: "",
@@ -358,7 +358,7 @@ return (
 
       {success && (
         <div className="md:col-span-2 rounded-xl border border-green-500/20 bg-green-500/10 px-5 py-4 text-center text-green-400">
-          ✅ Request sent successfully! We'll get back to you shortly.
+          âœ… Request sent successfully! We'll get back to you shortly.
         </div>
       )}
 

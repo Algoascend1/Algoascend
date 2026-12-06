@@ -34,7 +34,7 @@ export default function AdminDashboard() {
       const token = localStorage.getItem("token");
 
       const res = await axios.get(
-        "https://algofinalweb-backend-rohit.onrender.com/api/admin/students",
+        "https://algoascend-backend.vercel.app/api/admin/students",
         {
           headers: {
             Authorization: `Bearer ${token}`,

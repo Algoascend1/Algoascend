@@ -6,7 +6,7 @@ export const getCurrentUser = async () => {
   if (!token) return null;
 
   try {
-    const res = await axios.get("https://algofinalweb-backend-rohit.onrender.com/api/auth/me", {
+    const res = await axios.get("https://algoascend-backend.vercel.app/api/auth/me", {
       headers: {
         Authorization: `Bearer ${token}`,
       },

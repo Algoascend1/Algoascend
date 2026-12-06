@@ -48,7 +48,7 @@ const ActionButton = () => {
       }
 
       try {
-        const response = await axios.get("https://algofinalweb-backend-rohit.onrender.com/api/auth/me", {
+        const response = await axios.get("https://algoascend-backend.vercel.app/api/auth/me", {
           headers: { Authorization: `Bearer ${token}` }
         });
         
@@ -130,7 +130,7 @@ const ActionButton = () => {
               <p className="text-zinc-500 text-xs truncate">{user.email}</p>
               {isAdmin && (
                 <span className="text-xs text-[#3B82F6] font-medium">
-                  ⚡ Admin
+                  âš¡ Admin
                 </span>
               )}
             </DropdownMenuLabel>

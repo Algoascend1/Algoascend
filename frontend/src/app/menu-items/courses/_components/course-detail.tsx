@@ -40,7 +40,7 @@ export default function CourseDetail() {
       try {
         setLoading(true);
         // Ensure fetching from the correct backend URL
-        const response = await axios.get(`https://algofinalweb-backend-rohit.onrender.com/api/courses/${courseId}`);
+        const response = await axios.get(`https://algoascend-backend.vercel.app/api/courses/${courseId}`);
         setCourse(response.data);
         setError(null);
       } catch (err: unknown) {
@@ -73,7 +73,7 @@ async function handleBuy() {
 
   try {
     const response = await axios.get(
-      "https://algofinalweb-backend-rohit.onrender.com/api/auth/me",
+      "https://algoascend-backend.vercel.app/api/auth/me",
       {
         headers: {
           Authorization: `Bearer ${token}`,
@@ -120,7 +120,7 @@ async function handleBuy() {
   try {
 
     const res = await axios.post(
-      "https://algofinalweb-backend-rohit.onrender.com/api/payment/create-order",
+      "https://algoascend-backend.vercel.app/api/payment/create-order",
       {
         courseId: course.courseId,
         userId,
@@ -159,7 +159,7 @@ async function handleBuy() {
         try {
 
           const verify = await axios.post(
-            "https://algofinalweb-backend-rohit.onrender.com/api/payment/verify",
+            "https://algoascend-backend.vercel.app/api/payment/verify",
             {
               razorpay_order_id: resp.razorpay_order_id,
               razorpay_payment_id: resp.razorpay_payment_id,
@@ -240,7 +240,7 @@ async function handleBuy() {
           </p>
           <Link to="/courses">
             <Button variant="outline" className="border-[#3B82F6] text-[#3B82F6] hover:bg-[#2563EB]">
-              ← Back to Courses
+              â† Back to Courses
             </Button>
           </Link>
         </div>
@@ -304,7 +304,7 @@ async function handleBuy() {
       <div className="flex-1">
 
         <span className="inline-flex items-center px-4 py-2 rounded-full bg-[#3B82F6]/10 border border-[#3B82F6]/20 text-[#60A5FA] text-sm font-semibold">
-          🚀 Industry Ready Learning Path
+          ðŸš€ Industry Ready Learning Path
         </span>
 
         <h2 className="text-3xl md:text-4xl font-black mt-6 mb-4">
@@ -492,10 +492,10 @@ async function handleBuy() {
               <div className="pt-8 border-t border-gray-800 space-y-4">
                 <p className="text-sm font-bold text-gray-400 uppercase tracking-wider">Includes:</p>
                 <ul className="space-y-3 text-sm text-gray-400">
-                  <li className="flex items-center gap-3 italic">✓ Access on mobile and TV</li>
-                  <li className="flex items-center gap-3 italic">✓ Certificate of completion</li>
-                  <li className="flex items-center gap-3 italic">✓ Q&A with instructors</li>
-                  <li className="flex items-center gap-3 italic">✓ Downloadable resources</li>
+                  <li className="flex items-center gap-3 italic">âœ“ Access on mobile and TV</li>
+                  <li className="flex items-center gap-3 italic">âœ“ Certificate of completion</li>
+                  <li className="flex items-center gap-3 italic">âœ“ Q&A with instructors</li>
+                  <li className="flex items-center gap-3 italic">âœ“ Downloadable resources</li>
                 </ul>
               </div>
             </div>

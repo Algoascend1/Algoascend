@@ -31,20 +31,20 @@ export default function Login() {
     { code: '+65', name: 'Singapore' },
   ];
 
-  // ✅ FIX 2: Proper typing (already correct)
+  // âœ… FIX 2: Proper typing (already correct)
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>
   ) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  // ✅ FIX 3: Utility functions
+  // âœ… FIX 3: Utility functions
   const getFullMobileNumber = () =>
     `${formData.countryCode}${formData.mobileNumber}`;
 
   const isEmail = (val: string) => val.includes('@');
 
-  // ✅ FIX 4: Proper async handling
+  // âœ… FIX 4: Proper async handling
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
@@ -61,7 +61,7 @@ export default function Login() {
 
     try {
       const response = await axios.post(
-        'https://algofinalweb-backend-rohit.onrender.com/api/auth/login',
+        'https://algoascend-backend.vercel.app/api/auth/login',
         {
           ...identifier,
           password: formData.password,
@@ -126,7 +126,7 @@ if (user.role === "admin") {
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4 leading-tight">
             Empowering minds to<br />
             learn, grow, and succeed.<br />
-            <span className="text-blue-500">— AlgoAscend</span>
+            <span className="text-blue-500">â€” AlgoAscend</span>
           </h1>
 
           <div className="relative mt-8 flex items-center justify-center">
