@@ -43,7 +43,7 @@ export const courseGroups: CourseGroup[] = [
     {
       id: 1,
       title: "C & C++ Programming Fundamentals",
-      price: "₹16,000",
+      price: "₹18,118",
       image: course12,
       video: "",
       description:
@@ -64,7 +64,7 @@ export const courseGroups: CourseGroup[] = [
     {
       id: 2,
       title: "Python & Computer Science Foundations",
-      price: "₹20,000",
+      price: "₹18,118",
       image: course4,
       video: "",
       description:
@@ -85,7 +85,7 @@ export const courseGroups: CourseGroup[] = [
     {
       id: 3,
       title: "Data Structures & Algorithms",
-      price: "₹16,000",
+      price: "₹18,118",
       image: course5,
       video: "",
       description:
@@ -111,7 +111,7 @@ export const courseGroups: CourseGroup[] = [
     {
       id: 4,
       title: "Java & Spring Boot Foundations",
-      price: "₹16,000",
+      price: "₹18,118",
       image: course13,
       video: "",
       description:
@@ -132,7 +132,7 @@ export const courseGroups: CourseGroup[] = [
     {
       id: 5,
       title: "Front End Development",
-      price: "₹16,000",
+      price: "₹18,118",
       image: course14,
       video: "",
       description:
@@ -153,7 +153,7 @@ export const courseGroups: CourseGroup[] = [
     {
       id: 6,
       title: "Backend Development",
-      price: "₹16,000",
+      price: "₹18,118",
       image: course9,
       video: "",
       description:
@@ -179,7 +179,7 @@ export const courseGroups: CourseGroup[] = [
     {
       id: 7,
       title: "Data Science & Analytics",
-      price: "₹20,000",
+      price: "₹18,118",
       image: course2,
       video: "",
       description:
@@ -200,7 +200,7 @@ export const courseGroups: CourseGroup[] = [
     {
       id: 8,
       title: "Machine Learning Engineering",
-      price: "₹20,000",
+      price: "₹18,118",
       image: course7,
       video: "",
       description:
@@ -221,7 +221,7 @@ export const courseGroups: CourseGroup[] = [
     {
       id: 9,
       title: "Deep Learning & Advanced AI",
-      price: "₹20,000",
+      price: "₹18,118",
       image: course11,
       video: "",
       description:
@@ -242,7 +242,7 @@ export const courseGroups: CourseGroup[] = [
     {
       id: 10,
       title: "Data Engineering",
-      price: "₹20,000",
+      price: "₹18,118",
       image: course8,
       video: "",
       description:
@@ -263,7 +263,7 @@ export const courseGroups: CourseGroup[] = [
     {
       id: 11,
       title: "Cloud, MLOps & Deployment",
-      price: "₹20,000",
+      price: "₹18,118",
       image: course10,
       video: "",
       description:
@@ -289,7 +289,7 @@ export const courseGroups: CourseGroup[] = [
     {
       id: 12,
       title: "Generative AI & LLM Engineering",
-      price: "₹20,000",
+      price: "₹18,118",
       image: course6,
       video: "",
       description:
@@ -316,7 +316,7 @@ export const courseGroups: CourseGroup[] = [
     {
       id: 13,
       title: "UI/UX Design & Product Strategy",
-      price: "₹16,000",
+      price: "₹18,118",
       image: course1,
       video: "",
       description:
@@ -337,7 +337,7 @@ export const courseGroups: CourseGroup[] = [
     {
       id: 14,
       title: "Cybersecurity",
-      price: "₹20,000",
+      price: "₹18,118",
       image: course3,
       video: "",
       description:
@@ -358,7 +358,7 @@ export const courseGroups: CourseGroup[] = [
 {
   id: 15,
   title: "Graphic Design",
-  price: "₹20,000",
+  price: "₹18,118",
   image: course15,
   video: "",
   description:
